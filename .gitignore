@@ -1,0 +1,6 @@
+target/
+logs/
+reports/
+effective
+.idea/
+*.iml
